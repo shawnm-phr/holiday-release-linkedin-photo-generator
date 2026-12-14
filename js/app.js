@@ -780,7 +780,7 @@
     b.type = 'button';
     b.className = 'chip';
     b.setAttribute('role', 'tab');
-    b.textContent = c.label;
+    b.textContent = 'Option ' + (idx + 1);
     b.addEventListener('click', function () { selectCaption(idx); });
     chips.appendChild(b);
   });
