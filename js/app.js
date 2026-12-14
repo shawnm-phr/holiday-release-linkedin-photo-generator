@@ -576,7 +576,7 @@
     downloadBtn.classList.toggle('btn--primary', !yes);
     downloadBtn.classList.toggle('btn--done', yes);
     $('downloadLabel').textContent = yes ? 'Downloaded' : (changed ? 'Download again' : 'Download photo');
-    nextHint.textContent = yes ? 'Photo saved. Tap Next to get your caption.' :
+    nextHint.textContent = yes ? 'Photo saved. Tap Next to get your LinkedIn caption.' :
       (changed ? 'You changed your photo. Download it again to continue.' : 'Download your photo to continue.');
     nextHint.classList.toggle('is-ok', yes);
   }
