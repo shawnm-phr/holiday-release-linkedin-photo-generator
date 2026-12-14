@@ -11,13 +11,13 @@ window.BOOTH_CONFIG = {
   overlay: null, // e.g. 'assets/overlay.png'
 
   // Parts of the background to keep in FRONT of the person, cut out of the
-  // background itself. Measured in background pixels (template is 536 x 672).
+  // background itself. Measured in background pixels (template is 1120 x 1405).
   //   copy:  a solid piece, with rounded corners (the v10.4 badge)
   //   light: white text on the blue, background removed ("Join the Magic")
   // Not needed if you supply an overlay PNG above.
   foreground: [
-    { type: 'copy', x: 140, y: 515, w: 128, h: 124, radius: 22 },
-    { type: 'light', x: 282, y: 538, w: 124, h: 84 }
+    { type: 'copy', x: 288, y: 1026, w: 274, h: 268, radius: 46 },
+    { type: 'light', x: 588, y: 1076, w: 262, h: 178 }
   ],
 
   // Blue fade over the bottom of the person, behind the badge and text, so they
