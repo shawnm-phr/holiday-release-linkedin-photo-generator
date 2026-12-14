@@ -34,21 +34,26 @@ window.BOOTH_CONFIG = {
   personHeight: 0.80, // height of the person (top of head to bottom of photo)
   personX: 0.5,       // horizontal centre of the person (0 = left, 1 = right)
 
-  // Caption text. {event} and {hashtags} are filled in from the values below.
+  // Caption options, shown as buttons in the Share step (label = button text).
+  // {event} and {hashtags} are filled in from the values below if used.
   eventName: 'the PeoplesHR v10.4 Holiday Release',
-  hashtags: '#PeoplesHR #JoinTheMagic #HRTech',
+  hashtags: '#PeoplesHR #JoinTheMagic #HolidayRelease #Version104 #HRTech',
   captions: [
     {
-      label: 'Event',
-      text: 'Had a great time at {event} today. Good conversations about where HR and payroll are heading, and plenty of ideas to take back to the team.\n\nThanks to the PeoplesHR team for having me!\n\n{hashtags}'
+      label: 'More magic',
+      text: 'A new version, a little more magic and a whole lot of excitement! \u2744\ufe0f\u2728\n\n' +
+        'The PeoplesHR v10.4 Holiday Release is here, bringing enhanced Lexi AI capabilities, a redesigned Performance Evaluation experience and smarter ways to manage your workforce.\n\n' +
+        'This season, there\'s more to unwrap than just gifts.\n\n' +
+        'Join the magic with PeoplesHR v10.4!\n\n' +
+        '{hashtags}'
     },
     {
-      label: 'Learning',
-      text: 'One of the best parts of {event}: meeting people who are working on the same HR challenges we are. Simpler processes, better employee experience and smarter use of data came up again and again.\n\nGreat to connect with the PeoplesHR team.\n\n{hashtags}'
-    },
-    {
-      label: 'Short',
-      text: 'Stopped by {event} and left with new ideas and new connections. Thanks, PeoplesHR!\n\n{hashtags}'
+      label: 'Holiday mode',
+      text: 'Officially in holiday mode and ready for v10.4! \u2603\ufe0f\n\n' +
+        'From managing complex shifts and tracking performance throughout the year to doing more with Lexi AI, our latest release brings a little extra magic to everyday workforce management.\n\n' +
+        'New capabilities. New possibilities. Same passion for empowering people.\n\n' +
+        'Come join the magic with PeoplesHR v10.4!\n\n' +
+        '{hashtags}'
     }
   ],
 
