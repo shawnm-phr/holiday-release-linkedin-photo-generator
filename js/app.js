@@ -248,6 +248,10 @@
     edge(0, 0, d, 0);           // left
     edge(w, 0, w - d, 0);       // right
     edge(0, 0, 0, d);           // top
+    // Bottom too: when someone shrinks themselves, the photo's bottom edge
+    // comes into view and should fade rather than end in a hard line.
+    // At full size it sits under the blue fade at the bottom anyway.
+    edge(0, h, 0, h - d);       // bottom
     return (p.feathered = c);
   }
 
@@ -448,10 +452,15 @@
 
     if (person) {
       var b = person.bbox;
-      var s = baseScale(W, H) * place.zoom;
+      // Default placement (zoom 1) sits the person's bottom on the anchor.
+      // Size changes then scale around the person's centre, not the bottom.
+      var s0 = baseScale(W, H);
+      var s = s0 * place.zoom;
       var anc = anchorPoint(W, H);
-      var dx = anc.x - (b.x + b.w / 2) * s;
-      var dy = anc.y - (b.y + b.h) * s;
+      var cx = anc.x;
+      var cy = anc.y - (b.h / 2) * s0;
+      var dx = cx - (b.x + b.w / 2) * s;
+      var dy = cy - (b.y + b.h / 2) * s;
       ctx.imageSmoothingQuality = 'high';
       ctx.drawImage(featherFrame(person), dx, dy, person.canvas.width * s, person.canvas.height * s);
     }
