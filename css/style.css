@@ -423,3 +423,4 @@ textarea:focus { outline: 2px solid var(--blue); border-color: transparent; }
 }
 
 .chips__title { margin: 0 0 8px; font-size: 0.85rem; font-weight: 600; color: var(--navy); }
+.chips__title span { display: block; font-weight: 400; color: var(--muted); font-size: 0.8rem; }
